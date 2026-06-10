@@ -1,0 +1,2 @@
+Este repositorio contiene una serie de ejercicios prácticos desarrollados en Java, enfocados en el aprendizaje de la Programación Orientada a Objetos (POO) y el manejo de arreglos (arrays).
+Cada carpeta (ejercicio1, ejercicio2, …, ejercicio10) representa un ejercicio independiente que aborda diferentes conceptos fundamentales de la programación, aplicando además el principio de Responsabilidad Única, donde cada clase tiene una función específica dentro del programa.
